@@ -37,5 +37,5 @@ Here are the following arguments in order:
 - `ar122.tree`: This is the third positional argument. This is the GTDB tree file.
 - `ar122.input.h5`: This is the fourth positional argument. This is the path to the file to write to. 
 
-A useful option is the `-a/--accessions` flag. You can pass in a list of accession to convert (i.e. a file with accession per line). Use this for making small test datasets. Additional arguments are available with `deep-taxon prepare-data -h`.
+A useful option is the `-A/--accessions` flag. You can pass in a list of accession to convert (i.e. a file with accession per line). Use this for making small test datasets. Additional arguments are available with `deep-taxon prepare-data -h`.
 
